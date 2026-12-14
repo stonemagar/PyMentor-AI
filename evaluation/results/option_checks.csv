@@ -1,0 +1,307 @@
+question,option,correct,mapped,feedback,passed
+Q_AndConcept_01,Q_AndConcept_01_correct,True,False,"Correct. For Boolean operands, and is true only when both operands are true.",True
+Q_AndConcept_01,Q_AndConcept_01_misconception,False,True,"For Boolean operands, and is true only when both operands are true.",True
+Q_AndConcept_01,Q_AndConcept_01_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_AndConcept_02,Q_AndConcept_02_correct,True,False,"Correct. For Boolean operands, and is true only when both operands are true.",True
+Q_AndConcept_02,Q_AndConcept_02_misconception,False,True,"For Boolean operands, and is true only when both operands are true.",True
+Q_AndConcept_02,Q_AndConcept_02_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_AndConcept_03,Q_AndConcept_03_correct,True,False,"Correct. For Boolean operands, and is true only when both operands are true.",True
+Q_AndConcept_03,Q_AndConcept_03_misconception,False,True,"For Boolean operands, and is true only when both operands are true.",True
+Q_AndConcept_03,Q_AndConcept_03_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_AndConcept_04,Q_AndConcept_04_correct,True,False,"Correct. For Boolean operands, and is true only when both operands are true.",True
+Q_AndConcept_04,Q_AndConcept_04_misconception,False,True,"For Boolean operands, and is true only when both operands are true.",True
+Q_AndConcept_04,Q_AndConcept_04_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_AndConcept_V2_L1,Q_AndConcept_V2_L1_correct,True,False,"Correct. For Boolean operands, and is true only when both operands are true.",True
+Q_AndConcept_V2_L1,Q_AndConcept_V2_L1_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_AndConcept_V2_L1,Q_AndConcept_V2_L1_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_AndConcept_V2_L3,Q_AndConcept_V2_L3_correct,True,False,"Correct. For Boolean operands, and is true only when both operands are true.",True
+Q_AndConcept_V2_L3,Q_AndConcept_V2_L3_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_AndConcept_V2_L3,Q_AndConcept_V2_L3_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_BreakConcept_01,Q_BreakConcept_01_correct,True,False,Correct. break exits the innermost enclosing loop immediately.,True
+Q_BreakConcept_01,Q_BreakConcept_01_misconception,False,True,break exits the innermost enclosing loop immediately.,True
+Q_BreakConcept_01,Q_BreakConcept_01_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_BreakConcept_02,Q_BreakConcept_02_correct,True,False,Correct. break exits the innermost enclosing loop immediately.,True
+Q_BreakConcept_02,Q_BreakConcept_02_misconception,False,True,break exits the innermost enclosing loop immediately.,True
+Q_BreakConcept_02,Q_BreakConcept_02_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_BreakConcept_03,Q_BreakConcept_03_correct,True,False,Correct. break exits the innermost enclosing loop immediately.,True
+Q_BreakConcept_03,Q_BreakConcept_03_misconception,False,True,break exits the innermost enclosing loop immediately.,True
+Q_BreakConcept_03,Q_BreakConcept_03_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_BreakConcept_04,Q_BreakConcept_04_correct,True,False,Correct. break exits the innermost enclosing loop immediately.,True
+Q_BreakConcept_04,Q_BreakConcept_04_misconception,False,True,break exits the innermost enclosing loop immediately.,True
+Q_BreakConcept_04,Q_BreakConcept_04_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_BreakConcept_V2_L1,Q_BreakConcept_V2_L1_correct,True,False,Correct. break exits the innermost enclosing loop immediately.,True
+Q_BreakConcept_V2_L1,Q_BreakConcept_V2_L1_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_BreakConcept_V2_L1,Q_BreakConcept_V2_L1_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_BreakConcept_V2_L3,Q_BreakConcept_V2_L3_correct,True,False,Correct. break exits the innermost enclosing loop immediately.,True
+Q_BreakConcept_V2_L3,Q_BreakConcept_V2_L3_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_BreakConcept_V2_L3,Q_BreakConcept_V2_L3_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ComparisonConcept_01,Q_ComparisonConcept_01_correct,True,False,Correct. A strict greater-than comparison excludes equal values.,True
+Q_ComparisonConcept_01,Q_ComparisonConcept_01_misconception,False,True,A strict greater-than comparison excludes equal values.,True
+Q_ComparisonConcept_01,Q_ComparisonConcept_01_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ComparisonConcept_02,Q_ComparisonConcept_02_correct,True,False,Correct. A strict greater-than comparison excludes equal values.,True
+Q_ComparisonConcept_02,Q_ComparisonConcept_02_misconception,False,True,A strict greater-than comparison excludes equal values.,True
+Q_ComparisonConcept_02,Q_ComparisonConcept_02_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ComparisonConcept_03,Q_ComparisonConcept_03_correct,True,False,Correct. A strict greater-than comparison excludes equal values.,True
+Q_ComparisonConcept_03,Q_ComparisonConcept_03_misconception,False,True,A strict greater-than comparison excludes equal values.,True
+Q_ComparisonConcept_03,Q_ComparisonConcept_03_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ComparisonConcept_04,Q_ComparisonConcept_04_correct,True,False,Correct. A strict greater-than comparison excludes equal values.,True
+Q_ComparisonConcept_04,Q_ComparisonConcept_04_misconception,False,True,A strict greater-than comparison excludes equal values.,True
+Q_ComparisonConcept_04,Q_ComparisonConcept_04_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ComparisonConcept_V2_L2,Q_ComparisonConcept_V2_L2_correct,True,False,Correct. A strict greater-than comparison excludes equal values.,True
+Q_ComparisonConcept_V2_L2,Q_ComparisonConcept_V2_L2_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ComparisonConcept_V2_L2,Q_ComparisonConcept_V2_L2_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ComparisonConcept_V2_L3,Q_ComparisonConcept_V2_L3_correct,True,False,Correct. A strict greater-than comparison excludes equal values.,True
+Q_ComparisonConcept_V2_L3,Q_ComparisonConcept_V2_L3_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ComparisonConcept_V2_L3,Q_ComparisonConcept_V2_L3_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ContinueConcept_01,Q_ContinueConcept_01_correct,True,False,Correct. continue skips the rest of the current iteration and proceeds to the next one.,True
+Q_ContinueConcept_01,Q_ContinueConcept_01_misconception,False,True,continue skips the rest of the current iteration and proceeds to the next one.,True
+Q_ContinueConcept_01,Q_ContinueConcept_01_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ContinueConcept_02,Q_ContinueConcept_02_correct,True,False,Correct. continue skips the rest of the current iteration and proceeds to the next one.,True
+Q_ContinueConcept_02,Q_ContinueConcept_02_misconception,False,True,continue skips the rest of the current iteration and proceeds to the next one.,True
+Q_ContinueConcept_02,Q_ContinueConcept_02_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ContinueConcept_03,Q_ContinueConcept_03_correct,True,False,Correct. continue skips the rest of the current iteration and proceeds to the next one.,True
+Q_ContinueConcept_03,Q_ContinueConcept_03_misconception,False,True,continue skips the rest of the current iteration and proceeds to the next one.,True
+Q_ContinueConcept_03,Q_ContinueConcept_03_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ContinueConcept_04,Q_ContinueConcept_04_correct,True,False,Correct. continue skips the rest of the current iteration and proceeds to the next one.,True
+Q_ContinueConcept_04,Q_ContinueConcept_04_misconception,False,True,continue skips the rest of the current iteration and proceeds to the next one.,True
+Q_ContinueConcept_04,Q_ContinueConcept_04_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ContinueConcept_V2_L1,Q_ContinueConcept_V2_L1_correct,True,False,Correct. continue skips the rest of the current iteration and proceeds to the next one.,True
+Q_ContinueConcept_V2_L1,Q_ContinueConcept_V2_L1_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ContinueConcept_V2_L1,Q_ContinueConcept_V2_L1_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ContinueConcept_V2_L3,Q_ContinueConcept_V2_L3_correct,True,False,Correct. continue skips the rest of the current iteration and proceeds to the next one.,True
+Q_ContinueConcept_V2_L3,Q_ContinueConcept_V2_L3_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ContinueConcept_V2_L3,Q_ContinueConcept_V2_L3_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ElifConcept_01,Q_ElifConcept_01_correct,True,False,Correct. An if/elif chain executes only the first true branch.,True
+Q_ElifConcept_01,Q_ElifConcept_01_misconception,False,True,An if/elif chain executes only the first true branch.,True
+Q_ElifConcept_01,Q_ElifConcept_01_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ElifConcept_02,Q_ElifConcept_02_correct,True,False,Correct. An if/elif chain executes only the first true branch.,True
+Q_ElifConcept_02,Q_ElifConcept_02_misconception,False,True,An if/elif chain executes only the first true branch.,True
+Q_ElifConcept_02,Q_ElifConcept_02_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ElifConcept_03,Q_ElifConcept_03_correct,True,False,Correct. An if/elif chain executes only the first true branch.,True
+Q_ElifConcept_03,Q_ElifConcept_03_misconception,False,True,An if/elif chain executes only the first true branch.,True
+Q_ElifConcept_03,Q_ElifConcept_03_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ElifConcept_04,Q_ElifConcept_04_correct,True,False,Correct. An if/elif chain executes only the first true branch.,True
+Q_ElifConcept_04,Q_ElifConcept_04_misconception,False,True,An if/elif chain executes only the first true branch.,True
+Q_ElifConcept_04,Q_ElifConcept_04_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ElifConcept_V2_L1,Q_ElifConcept_V2_L1_correct,True,False,Correct. An if/elif chain executes only the first true branch.,True
+Q_ElifConcept_V2_L1,Q_ElifConcept_V2_L1_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ElifConcept_V2_L1,Q_ElifConcept_V2_L1_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ElifConcept_V2_L3,Q_ElifConcept_V2_L3_correct,True,False,Correct. An if/elif chain executes only the first true branch.,True
+Q_ElifConcept_V2_L3,Q_ElifConcept_V2_L3_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ElifConcept_V2_L3,Q_ElifConcept_V2_L3_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ElseConcept_01,Q_ElseConcept_01_correct,True,False,Correct. The else branch executes only when the associated if condition is false.,True
+Q_ElseConcept_01,Q_ElseConcept_01_misconception,False,True,The else branch executes only when the associated if condition is false.,True
+Q_ElseConcept_01,Q_ElseConcept_01_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ElseConcept_02,Q_ElseConcept_02_correct,True,False,Correct. The else branch executes only when the associated if condition is false.,True
+Q_ElseConcept_02,Q_ElseConcept_02_misconception,False,True,The else branch executes only when the associated if condition is false.,True
+Q_ElseConcept_02,Q_ElseConcept_02_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ElseConcept_03,Q_ElseConcept_03_correct,True,False,Correct. The else branch executes only when the associated if condition is false.,True
+Q_ElseConcept_03,Q_ElseConcept_03_misconception,False,True,The else branch executes only when the associated if condition is false.,True
+Q_ElseConcept_03,Q_ElseConcept_03_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ElseConcept_04,Q_ElseConcept_04_correct,True,False,Correct. The else branch executes only when the associated if condition is false.,True
+Q_ElseConcept_04,Q_ElseConcept_04_misconception,False,True,The else branch executes only when the associated if condition is false.,True
+Q_ElseConcept_04,Q_ElseConcept_04_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ElseConcept_V2_L2,Q_ElseConcept_V2_L2_correct,True,False,Correct. The else branch executes only when the associated if condition is false.,True
+Q_ElseConcept_V2_L2,Q_ElseConcept_V2_L2_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ElseConcept_V2_L2,Q_ElseConcept_V2_L2_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ElseConcept_V2_L3,Q_ElseConcept_V2_L3_correct,True,False,Correct. The else branch executes only when the associated if condition is false.,True
+Q_ElseConcept_V2_L3,Q_ElseConcept_V2_L3_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ElseConcept_V2_L3,Q_ElseConcept_V2_L3_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_EqualityConcept_01,Q_EqualityConcept_01_correct,True,False,Correct. The != operator is true only when the operands are unequal.,True
+Q_EqualityConcept_01,Q_EqualityConcept_01_misconception,False,True,The != operator is true only when the operands are unequal.,True
+Q_EqualityConcept_01,Q_EqualityConcept_01_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_EqualityConcept_02,Q_EqualityConcept_02_correct,True,False,Correct. The != operator is true only when the operands are unequal.,True
+Q_EqualityConcept_02,Q_EqualityConcept_02_misconception,False,True,The != operator is true only when the operands are unequal.,True
+Q_EqualityConcept_02,Q_EqualityConcept_02_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_EqualityConcept_03,Q_EqualityConcept_03_correct,True,False,Correct. The != operator is true only when the operands are unequal.,True
+Q_EqualityConcept_03,Q_EqualityConcept_03_misconception,False,True,The != operator is true only when the operands are unequal.,True
+Q_EqualityConcept_03,Q_EqualityConcept_03_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_EqualityConcept_04,Q_EqualityConcept_04_correct,True,False,Correct. The != operator is true only when the operands are unequal.,True
+Q_EqualityConcept_04,Q_EqualityConcept_04_misconception,False,True,The != operator is true only when the operands are unequal.,True
+Q_EqualityConcept_04,Q_EqualityConcept_04_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_EqualityConcept_V2_L2,Q_EqualityConcept_V2_L2_correct,True,False,Correct. The != operator is true only when the operands are unequal.,True
+Q_EqualityConcept_V2_L2,Q_EqualityConcept_V2_L2_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_EqualityConcept_V2_L2,Q_EqualityConcept_V2_L2_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_EqualityConcept_V2_L3,Q_EqualityConcept_V2_L3_correct,True,False,Correct. The != operator is true only when the operands are unequal.,True
+Q_EqualityConcept_V2_L3,Q_EqualityConcept_V2_L3_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_EqualityConcept_V2_L3,Q_EqualityConcept_V2_L3_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ForLoopConcept_01,Q_ForLoopConcept_01_correct,True,False,Correct. A for loop iterates over the actual elements of the iterable.,True
+Q_ForLoopConcept_01,Q_ForLoopConcept_01_misconception,False,True,A for loop iterates over the actual elements of the iterable.,True
+Q_ForLoopConcept_01,Q_ForLoopConcept_01_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ForLoopConcept_02,Q_ForLoopConcept_02_correct,True,False,Correct. A for loop iterates over the actual elements of the iterable.,True
+Q_ForLoopConcept_02,Q_ForLoopConcept_02_misconception,False,True,A for loop iterates over the actual elements of the iterable.,True
+Q_ForLoopConcept_02,Q_ForLoopConcept_02_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ForLoopConcept_03,Q_ForLoopConcept_03_correct,True,False,Correct. A for loop iterates over the actual elements of the iterable.,True
+Q_ForLoopConcept_03,Q_ForLoopConcept_03_misconception,False,True,A for loop iterates over the actual elements of the iterable.,True
+Q_ForLoopConcept_03,Q_ForLoopConcept_03_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ForLoopConcept_04,Q_ForLoopConcept_04_correct,True,False,Correct. A for loop iterates over the actual elements of the iterable.,True
+Q_ForLoopConcept_04,Q_ForLoopConcept_04_misconception,False,True,A for loop iterates over the actual elements of the iterable.,True
+Q_ForLoopConcept_04,Q_ForLoopConcept_04_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ForLoopConcept_V2_L2,Q_ForLoopConcept_V2_L2_correct,True,False,Correct. A for loop iterates over the actual elements of the iterable.,True
+Q_ForLoopConcept_V2_L2,Q_ForLoopConcept_V2_L2_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ForLoopConcept_V2_L2,Q_ForLoopConcept_V2_L2_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ForLoopConcept_V2_L3,Q_ForLoopConcept_V2_L3_correct,True,False,Correct. A for loop iterates over the actual elements of the iterable.,True
+Q_ForLoopConcept_V2_L3,Q_ForLoopConcept_V2_L3_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_ForLoopConcept_V2_L3,Q_ForLoopConcept_V2_L3_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_IfConcept_01,Q_IfConcept_01_correct,True,False,Correct. An if body executes only when its condition is truthy.,True
+Q_IfConcept_01,Q_IfConcept_01_misconception,False,True,An if body executes only when its condition is truthy.,True
+Q_IfConcept_01,Q_IfConcept_01_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_IfConcept_02,Q_IfConcept_02_correct,True,False,Correct. An if body executes only when its condition is truthy.,True
+Q_IfConcept_02,Q_IfConcept_02_misconception,False,True,An if body executes only when its condition is truthy.,True
+Q_IfConcept_02,Q_IfConcept_02_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_IfConcept_03,Q_IfConcept_03_correct,True,False,Correct. An if body executes only when its condition is truthy.,True
+Q_IfConcept_03,Q_IfConcept_03_misconception,False,True,An if body executes only when its condition is truthy.,True
+Q_IfConcept_03,Q_IfConcept_03_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_IfConcept_04,Q_IfConcept_04_correct,True,False,Correct. An if body executes only when its condition is truthy.,True
+Q_IfConcept_04,Q_IfConcept_04_misconception,False,True,An if body executes only when its condition is truthy.,True
+Q_IfConcept_04,Q_IfConcept_04_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_IfConcept_V2_L2,Q_IfConcept_V2_L2_correct,True,False,Correct. An if body executes only when its condition is truthy.,True
+Q_IfConcept_V2_L2,Q_IfConcept_V2_L2_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_IfConcept_V2_L2,Q_IfConcept_V2_L2_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_IfConcept_V2_L3,Q_IfConcept_V2_L3_correct,True,False,Correct. An if body executes only when its condition is truthy.,True
+Q_IfConcept_V2_L3,Q_IfConcept_V2_L3_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_IfConcept_V2_L3,Q_IfConcept_V2_L3_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_NestedIfConcept_01,Q_NestedIfConcept_01_correct,True,False,Correct. A nested if statement is reached only when its enclosing branch executes.,True
+Q_NestedIfConcept_01,Q_NestedIfConcept_01_misconception,False,True,A nested if statement is reached only when its enclosing branch executes.,True
+Q_NestedIfConcept_01,Q_NestedIfConcept_01_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_NestedIfConcept_02,Q_NestedIfConcept_02_correct,True,False,Correct. A nested if statement is reached only when its enclosing branch executes.,True
+Q_NestedIfConcept_02,Q_NestedIfConcept_02_misconception,False,True,A nested if statement is reached only when its enclosing branch executes.,True
+Q_NestedIfConcept_02,Q_NestedIfConcept_02_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_NestedIfConcept_03,Q_NestedIfConcept_03_correct,True,False,Correct. A nested if statement is reached only when its enclosing branch executes.,True
+Q_NestedIfConcept_03,Q_NestedIfConcept_03_misconception,False,True,A nested if statement is reached only when its enclosing branch executes.,True
+Q_NestedIfConcept_03,Q_NestedIfConcept_03_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_NestedIfConcept_04,Q_NestedIfConcept_04_correct,True,False,Correct. A nested if statement is reached only when its enclosing branch executes.,True
+Q_NestedIfConcept_04,Q_NestedIfConcept_04_misconception,False,True,A nested if statement is reached only when its enclosing branch executes.,True
+Q_NestedIfConcept_04,Q_NestedIfConcept_04_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_NestedIfConcept_V2_L1,Q_NestedIfConcept_V2_L1_correct,True,False,Correct. A nested if statement is reached only when its enclosing branch executes.,True
+Q_NestedIfConcept_V2_L1,Q_NestedIfConcept_V2_L1_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_NestedIfConcept_V2_L1,Q_NestedIfConcept_V2_L1_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_NestedIfConcept_V2_L2,Q_NestedIfConcept_V2_L2_correct,True,False,Correct. A nested if statement is reached only when its enclosing branch executes.,True
+Q_NestedIfConcept_V2_L2,Q_NestedIfConcept_V2_L2_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_NestedIfConcept_V2_L2,Q_NestedIfConcept_V2_L2_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_NestedLoopConcept_01,Q_NestedLoopConcept_01_correct,True,False,"Correct. When the inner loop has a fixed length, total inner-body executions equal outer iterations multiplied by inner iterations.",True
+Q_NestedLoopConcept_01,Q_NestedLoopConcept_01_misconception,False,True,"When the inner loop has a fixed length, total inner-body executions equal outer iterations multiplied by inner iterations.",True
+Q_NestedLoopConcept_01,Q_NestedLoopConcept_01_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_NestedLoopConcept_02,Q_NestedLoopConcept_02_correct,True,False,"Correct. When the inner loop has a fixed length, total inner-body executions equal outer iterations multiplied by inner iterations.",True
+Q_NestedLoopConcept_02,Q_NestedLoopConcept_02_misconception,False,True,"When the inner loop has a fixed length, total inner-body executions equal outer iterations multiplied by inner iterations.",True
+Q_NestedLoopConcept_02,Q_NestedLoopConcept_02_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_NestedLoopConcept_03,Q_NestedLoopConcept_03_correct,True,False,"Correct. When the inner loop has a fixed length, total inner-body executions equal outer iterations multiplied by inner iterations.",True
+Q_NestedLoopConcept_03,Q_NestedLoopConcept_03_misconception,False,True,"When the inner loop has a fixed length, total inner-body executions equal outer iterations multiplied by inner iterations.",True
+Q_NestedLoopConcept_03,Q_NestedLoopConcept_03_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_NestedLoopConcept_04,Q_NestedLoopConcept_04_correct,True,False,"Correct. When the inner loop has a fixed length, total inner-body executions equal outer iterations multiplied by inner iterations.",True
+Q_NestedLoopConcept_04,Q_NestedLoopConcept_04_misconception,False,True,"When the inner loop has a fixed length, total inner-body executions equal outer iterations multiplied by inner iterations.",True
+Q_NestedLoopConcept_04,Q_NestedLoopConcept_04_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_NestedLoopConcept_V2_L1,Q_NestedLoopConcept_V2_L1_correct,True,False,"Correct. When the inner loop has a fixed length, total inner-body executions equal outer iterations multiplied by inner iterations.",True
+Q_NestedLoopConcept_V2_L1,Q_NestedLoopConcept_V2_L1_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_NestedLoopConcept_V2_L1,Q_NestedLoopConcept_V2_L1_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_NestedLoopConcept_V2_L2,Q_NestedLoopConcept_V2_L2_correct,True,False,"Correct. When the inner loop has a fixed length, total inner-body executions equal outer iterations multiplied by inner iterations.",True
+Q_NestedLoopConcept_V2_L2,Q_NestedLoopConcept_V2_L2_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_NestedLoopConcept_V2_L2,Q_NestedLoopConcept_V2_L2_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_NotConcept_01,Q_NotConcept_01_correct,True,False,Correct. The not operator reverses the truth value of its operand.,True
+Q_NotConcept_01,Q_NotConcept_01_misconception,False,True,The not operator reverses the truth value of its operand.,True
+Q_NotConcept_01,Q_NotConcept_01_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_NotConcept_02,Q_NotConcept_02_correct,True,False,Correct. The not operator reverses the truth value of its operand.,True
+Q_NotConcept_02,Q_NotConcept_02_misconception,False,True,The not operator reverses the truth value of its operand.,True
+Q_NotConcept_02,Q_NotConcept_02_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_NotConcept_03,Q_NotConcept_03_correct,True,False,Correct. The not operator reverses the truth value of its operand.,True
+Q_NotConcept_03,Q_NotConcept_03_misconception,False,True,The not operator reverses the truth value of its operand.,True
+Q_NotConcept_03,Q_NotConcept_03_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_NotConcept_04,Q_NotConcept_04_correct,True,False,Correct. The not operator reverses the truth value of its operand.,True
+Q_NotConcept_04,Q_NotConcept_04_misconception,False,True,The not operator reverses the truth value of its operand.,True
+Q_NotConcept_04,Q_NotConcept_04_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_NotConcept_V2_L1,Q_NotConcept_V2_L1_correct,True,False,Correct. The not operator reverses the truth value of its operand.,True
+Q_NotConcept_V2_L1,Q_NotConcept_V2_L1_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_NotConcept_V2_L1,Q_NotConcept_V2_L1_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_NotConcept_V2_L3,Q_NotConcept_V2_L3_correct,True,False,Correct. The not operator reverses the truth value of its operand.,True
+Q_NotConcept_V2_L3,Q_NotConcept_V2_L3_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_NotConcept_V2_L3,Q_NotConcept_V2_L3_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_OrConcept_01,Q_OrConcept_01_correct,True,False,"Correct. For Boolean operands, or is true when at least one operand is true.",True
+Q_OrConcept_01,Q_OrConcept_01_misconception,False,True,"For Boolean operands, or is true when at least one operand is true.",True
+Q_OrConcept_01,Q_OrConcept_01_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_OrConcept_02,Q_OrConcept_02_correct,True,False,"Correct. For Boolean operands, or is true when at least one operand is true.",True
+Q_OrConcept_02,Q_OrConcept_02_misconception,False,True,"For Boolean operands, or is true when at least one operand is true.",True
+Q_OrConcept_02,Q_OrConcept_02_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_OrConcept_03,Q_OrConcept_03_correct,True,False,"Correct. For Boolean operands, or is true when at least one operand is true.",True
+Q_OrConcept_03,Q_OrConcept_03_misconception,False,True,"For Boolean operands, or is true when at least one operand is true.",True
+Q_OrConcept_03,Q_OrConcept_03_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_OrConcept_04,Q_OrConcept_04_correct,True,False,"Correct. For Boolean operands, or is true when at least one operand is true.",True
+Q_OrConcept_04,Q_OrConcept_04_misconception,False,True,"For Boolean operands, or is true when at least one operand is true.",True
+Q_OrConcept_04,Q_OrConcept_04_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_OrConcept_V2_L1,Q_OrConcept_V2_L1_correct,True,False,"Correct. For Boolean operands, or is true when at least one operand is true.",True
+Q_OrConcept_V2_L1,Q_OrConcept_V2_L1_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_OrConcept_V2_L1,Q_OrConcept_V2_L1_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_OrConcept_V2_L3,Q_OrConcept_V2_L3_correct,True,False,"Correct. For Boolean operands, or is true when at least one operand is true.",True
+Q_OrConcept_V2_L3,Q_OrConcept_V2_L3_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_OrConcept_V2_L3,Q_OrConcept_V2_L3_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_RangeBoundaryConcept_01,Q_RangeBoundaryConcept_01_correct,True,False,Correct. The stop argument is excluded from range.,True
+Q_RangeBoundaryConcept_01,Q_RangeBoundaryConcept_01_misconception,False,True,The stop argument is excluded from range.,True
+Q_RangeBoundaryConcept_01,Q_RangeBoundaryConcept_01_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_RangeBoundaryConcept_02,Q_RangeBoundaryConcept_02_correct,True,False,Correct. The stop argument is excluded from range.,True
+Q_RangeBoundaryConcept_02,Q_RangeBoundaryConcept_02_misconception,False,True,The stop argument is excluded from range.,True
+Q_RangeBoundaryConcept_02,Q_RangeBoundaryConcept_02_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_RangeBoundaryConcept_03,Q_RangeBoundaryConcept_03_correct,True,False,Correct. The stop argument is excluded from range.,True
+Q_RangeBoundaryConcept_03,Q_RangeBoundaryConcept_03_misconception,False,True,The stop argument is excluded from range.,True
+Q_RangeBoundaryConcept_03,Q_RangeBoundaryConcept_03_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_RangeBoundaryConcept_04,Q_RangeBoundaryConcept_04_correct,True,False,Correct. The stop argument is excluded from range.,True
+Q_RangeBoundaryConcept_04,Q_RangeBoundaryConcept_04_misconception,False,True,The stop argument is excluded from range.,True
+Q_RangeBoundaryConcept_04,Q_RangeBoundaryConcept_04_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_RangeBoundaryConcept_V2_L1,Q_RangeBoundaryConcept_V2_L1_correct,True,False,Correct. The stop argument is excluded from range.,True
+Q_RangeBoundaryConcept_V2_L1,Q_RangeBoundaryConcept_V2_L1_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_RangeBoundaryConcept_V2_L1,Q_RangeBoundaryConcept_V2_L1_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_RangeBoundaryConcept_V2_L3,Q_RangeBoundaryConcept_V2_L3_correct,True,False,Correct. The stop argument is excluded from range.,True
+Q_RangeBoundaryConcept_V2_L3,Q_RangeBoundaryConcept_V2_L3_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_RangeBoundaryConcept_V2_L3,Q_RangeBoundaryConcept_V2_L3_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_RangeConcept_01,Q_RangeConcept_01_correct,True,False,"Correct. With a single argument, range starts at zero and excludes its stop value.",True
+Q_RangeConcept_01,Q_RangeConcept_01_misconception,False,True,"With a single argument, range starts at zero and excludes its stop value.",True
+Q_RangeConcept_01,Q_RangeConcept_01_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_RangeConcept_02,Q_RangeConcept_02_correct,True,False,"Correct. With a single argument, range starts at zero and excludes its stop value.",True
+Q_RangeConcept_02,Q_RangeConcept_02_misconception,False,True,"With a single argument, range starts at zero and excludes its stop value.",True
+Q_RangeConcept_02,Q_RangeConcept_02_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_RangeConcept_03,Q_RangeConcept_03_correct,True,False,"Correct. With a single argument, range starts at zero and excludes its stop value.",True
+Q_RangeConcept_03,Q_RangeConcept_03_misconception,False,True,"With a single argument, range starts at zero and excludes its stop value.",True
+Q_RangeConcept_03,Q_RangeConcept_03_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_RangeConcept_04,Q_RangeConcept_04_correct,True,False,"Correct. With a single argument, range starts at zero and excludes its stop value.",True
+Q_RangeConcept_04,Q_RangeConcept_04_misconception,False,True,"With a single argument, range starts at zero and excludes its stop value.",True
+Q_RangeConcept_04,Q_RangeConcept_04_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_RangeConcept_V2_L2,Q_RangeConcept_V2_L2_correct,True,False,"Correct. With a single argument, range starts at zero and excludes its stop value.",True
+Q_RangeConcept_V2_L2,Q_RangeConcept_V2_L2_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_RangeConcept_V2_L2,Q_RangeConcept_V2_L2_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_RangeConcept_V2_L3,Q_RangeConcept_V2_L3_correct,True,False,"Correct. With a single argument, range starts at zero and excludes its stop value.",True
+Q_RangeConcept_V2_L3,Q_RangeConcept_V2_L3_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_RangeConcept_V2_L3,Q_RangeConcept_V2_L3_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_WhileConcept_01,Q_WhileConcept_01_correct,True,False,"Correct. A while loop checks its condition before each iteration, including the first.",True
+Q_WhileConcept_01,Q_WhileConcept_01_misconception,False,True,"A while loop checks its condition before each iteration, including the first.",True
+Q_WhileConcept_01,Q_WhileConcept_01_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_WhileConcept_02,Q_WhileConcept_02_correct,True,False,"Correct. A while loop checks its condition before each iteration, including the first.",True
+Q_WhileConcept_02,Q_WhileConcept_02_misconception,False,True,"A while loop checks its condition before each iteration, including the first.",True
+Q_WhileConcept_02,Q_WhileConcept_02_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_WhileConcept_03,Q_WhileConcept_03_correct,True,False,"Correct. A while loop checks its condition before each iteration, including the first.",True
+Q_WhileConcept_03,Q_WhileConcept_03_misconception,False,True,"A while loop checks its condition before each iteration, including the first.",True
+Q_WhileConcept_03,Q_WhileConcept_03_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_WhileConcept_04,Q_WhileConcept_04_correct,True,False,"Correct. A while loop checks its condition before each iteration, including the first.",True
+Q_WhileConcept_04,Q_WhileConcept_04_misconception,False,True,"A while loop checks its condition before each iteration, including the first.",True
+Q_WhileConcept_04,Q_WhileConcept_04_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_WhileConcept_V2_L1,Q_WhileConcept_V2_L1_correct,True,False,"Correct. A while loop checks its condition before each iteration, including the first.",True
+Q_WhileConcept_V2_L1,Q_WhileConcept_V2_L1_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_WhileConcept_V2_L1,Q_WhileConcept_V2_L1_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_WhileConcept_V2_L3,Q_WhileConcept_V2_L3_correct,True,False,"Correct. A while loop checks its condition before each iteration, including the first.",True
+Q_WhileConcept_V2_L3,Q_WhileConcept_V2_L3_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_WhileConcept_V2_L3,Q_WhileConcept_V2_L3_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_WhileUpdateConcept_01,Q_WhileUpdateConcept_01_correct,True,False,Correct. A while loop re-evaluates its condition after each iteration; updating the control variable can make the condition false.,True
+Q_WhileUpdateConcept_01,Q_WhileUpdateConcept_01_misconception,False,True,A while loop re-evaluates its condition after each iteration; updating the control variable can make the condition false.,True
+Q_WhileUpdateConcept_01,Q_WhileUpdateConcept_01_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_WhileUpdateConcept_02,Q_WhileUpdateConcept_02_correct,True,False,Correct. A while loop re-evaluates its condition after each iteration; updating the control variable can make the condition false.,True
+Q_WhileUpdateConcept_02,Q_WhileUpdateConcept_02_misconception,False,True,A while loop re-evaluates its condition after each iteration; updating the control variable can make the condition false.,True
+Q_WhileUpdateConcept_02,Q_WhileUpdateConcept_02_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_WhileUpdateConcept_03,Q_WhileUpdateConcept_03_correct,True,False,Correct. A while loop re-evaluates its condition after each iteration; updating the control variable can make the condition false.,True
+Q_WhileUpdateConcept_03,Q_WhileUpdateConcept_03_misconception,False,True,A while loop re-evaluates its condition after each iteration; updating the control variable can make the condition false.,True
+Q_WhileUpdateConcept_03,Q_WhileUpdateConcept_03_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_WhileUpdateConcept_04,Q_WhileUpdateConcept_04_correct,True,False,Correct. A while loop re-evaluates its condition after each iteration; updating the control variable can make the condition false.,True
+Q_WhileUpdateConcept_04,Q_WhileUpdateConcept_04_misconception,False,True,A while loop re-evaluates its condition after each iteration; updating the control variable can make the condition false.,True
+Q_WhileUpdateConcept_04,Q_WhileUpdateConcept_04_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_WhileUpdateConcept_V2_L1,Q_WhileUpdateConcept_V2_L1_correct,True,False,Correct. A while loop re-evaluates its condition after each iteration; updating the control variable can make the condition false.,True
+Q_WhileUpdateConcept_V2_L1,Q_WhileUpdateConcept_V2_L1_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_WhileUpdateConcept_V2_L1,Q_WhileUpdateConcept_V2_L1_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_WhileUpdateConcept_V2_L3,Q_WhileUpdateConcept_V2_L3_correct,True,False,Correct. A while loop re-evaluates its condition after each iteration; updating the control variable can make the condition false.,True
+Q_WhileUpdateConcept_V2_L3,Q_WhileUpdateConcept_V2_L3_alternative,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True
+Q_WhileUpdateConcept_V2_L3,Q_WhileUpdateConcept_V2_L3_other,False,False,Review the concept and trace each line. This answer has no specific misconception mapping.,True

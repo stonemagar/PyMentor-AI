@@ -1,0 +1,9 @@
+PyMentor AI version 2 — local regression evaluation
+Python 3.13.5
+................................................                         [100%]
+48 passed in 4.06s
+
+Question outputs: 102/102
+Answer option checks: 306/306
+Competency queries: 10/10
+HermiT and human usability not tested.

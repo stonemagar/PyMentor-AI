@@ -1,0 +1,169 @@
+{
+  "python": "3.13.5",
+  "questions": 102,
+  "correct_code_outputs": 102,
+  "answer_options": 306,
+  "valid_option_checks": 306,
+  "mapped_incorrect_options": 68,
+  "unmapped_incorrect_options": 136,
+  "competency_checks_passed": 10,
+  "difficulty_counts": {
+    "2": 44,
+    "1": 35,
+    "3": 23
+  },
+  "concepts_without_difficulty3": 0,
+  "recommendation_benchmark": {
+    "iterations": 200,
+    "history_length": 44,
+    "median_ms": 0.04335049999326657,
+    "p95_ms": 0.0799700000015946,
+    "max_ms": 0.22326699999553057
+  },
+  "simulations": [
+    {
+      "scenario": "all_correct",
+      "arm": "adaptive_v2",
+      "practice_questions": 40,
+      "distinct_practice_concepts": 15,
+      "mastered_concepts": 14,
+      "prerequisite_violations": 0,
+      "wrong_followup_opportunities": 0,
+      "same_concept_followups": 0,
+      "repeated_practice_questions": 1,
+      "correct_practice_answers": 40
+    },
+    {
+      "scenario": "all_correct",
+      "arm": "adaptive_v1_same_bank",
+      "practice_questions": 40,
+      "distinct_practice_concepts": 15,
+      "mastered_concepts": 14,
+      "prerequisite_violations": 0,
+      "wrong_followup_opportunities": 0,
+      "same_concept_followups": 0,
+      "repeated_practice_questions": 8,
+      "correct_practice_answers": 40
+    },
+    {
+      "scenario": "all_correct",
+      "arm": "fixed",
+      "practice_questions": 40,
+      "distinct_practice_concepts": 7,
+      "mastered_concepts": 7,
+      "prerequisite_violations": 0,
+      "wrong_followup_opportunities": 0,
+      "same_concept_followups": 0,
+      "repeated_practice_questions": 3,
+      "correct_practice_answers": 40
+    },
+    {
+      "scenario": "range_initial_errors",
+      "arm": "adaptive_v2",
+      "practice_questions": 40,
+      "distinct_practice_concepts": 15,
+      "mastered_concepts": 12,
+      "prerequisite_violations": 0,
+      "wrong_followup_opportunities": 2,
+      "same_concept_followups": 2,
+      "repeated_practice_questions": 2,
+      "correct_practice_answers": 38
+    },
+    {
+      "scenario": "range_initial_errors",
+      "arm": "adaptive_v1_same_bank",
+      "practice_questions": 40,
+      "distinct_practice_concepts": 15,
+      "mastered_concepts": 12,
+      "prerequisite_violations": 0,
+      "wrong_followup_opportunities": 2,
+      "same_concept_followups": 2,
+      "repeated_practice_questions": 7,
+      "correct_practice_answers": 38
+    },
+    {
+      "scenario": "range_initial_errors",
+      "arm": "fixed",
+      "practice_questions": 40,
+      "distinct_practice_concepts": 7,
+      "mastered_concepts": 7,
+      "prerequisite_violations": 0,
+      "wrong_followup_opportunities": 0,
+      "same_concept_followups": 0,
+      "repeated_practice_questions": 3,
+      "correct_practice_answers": 40
+    },
+    {
+      "scenario": "for_loop_initial_errors",
+      "arm": "adaptive_v2",
+      "practice_questions": 40,
+      "distinct_practice_concepts": 15,
+      "mastered_concepts": 12,
+      "prerequisite_violations": 0,
+      "wrong_followup_opportunities": 1,
+      "same_concept_followups": 1,
+      "repeated_practice_questions": 2,
+      "correct_practice_answers": 39
+    },
+    {
+      "scenario": "for_loop_initial_errors",
+      "arm": "adaptive_v1_same_bank",
+      "practice_questions": 40,
+      "distinct_practice_concepts": 15,
+      "mastered_concepts": 12,
+      "prerequisite_violations": 0,
+      "wrong_followup_opportunities": 1,
+      "same_concept_followups": 1,
+      "repeated_practice_questions": 7,
+      "correct_practice_answers": 39
+    },
+    {
+      "scenario": "for_loop_initial_errors",
+      "arm": "fixed",
+      "practice_questions": 40,
+      "distinct_practice_concepts": 7,
+      "mastered_concepts": 7,
+      "prerequisite_violations": 0,
+      "wrong_followup_opportunities": 1,
+      "same_concept_followups": 1,
+      "repeated_practice_questions": 3,
+      "correct_practice_answers": 39
+    },
+    {
+      "scenario": "persistent_for_loop_errors",
+      "arm": "adaptive_v2",
+      "practice_questions": 40,
+      "distinct_practice_concepts": 10,
+      "mastered_concepts": 4,
+      "prerequisite_violations": 0,
+      "wrong_followup_opportunities": 24,
+      "same_concept_followups": 16,
+      "repeated_practice_questions": 21,
+      "correct_practice_answers": 15
+    },
+    {
+      "scenario": "persistent_for_loop_errors",
+      "arm": "adaptive_v1_same_bank",
+      "practice_questions": 40,
+      "distinct_practice_concepts": 1,
+      "mastered_concepts": 0,
+      "prerequisite_violations": 0,
+      "wrong_followup_opportunities": 39,
+      "same_concept_followups": 39,
+      "repeated_practice_questions": 37,
+      "correct_practice_answers": 0
+    },
+    {
+      "scenario": "persistent_for_loop_errors",
+      "arm": "fixed",
+      "practice_questions": 40,
+      "distinct_practice_concepts": 7,
+      "mastered_concepts": 6,
+      "prerequisite_violations": 0,
+      "wrong_followup_opportunities": 6,
+      "same_concept_followups": 5,
+      "repeated_practice_questions": 3,
+      "correct_practice_answers": 34
+    }
+  ]
+}

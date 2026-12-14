@@ -1,0 +1,13 @@
+scenario,arm,practice_questions,distinct_practice_concepts,mastered_concepts,prerequisite_violations,wrong_followup_opportunities,same_concept_followups,repeated_practice_questions,correct_practice_answers
+all_correct,adaptive_v2,40,15,14,0,0,0,1,40
+all_correct,adaptive_v1_same_bank,40,15,14,0,0,0,8,40
+all_correct,fixed,40,7,7,0,0,0,3,40
+range_initial_errors,adaptive_v2,40,15,12,0,2,2,2,38
+range_initial_errors,adaptive_v1_same_bank,40,15,12,0,2,2,7,38
+range_initial_errors,fixed,40,7,7,0,0,0,3,40
+for_loop_initial_errors,adaptive_v2,40,15,12,0,1,1,2,39
+for_loop_initial_errors,adaptive_v1_same_bank,40,15,12,0,1,1,7,39
+for_loop_initial_errors,fixed,40,7,7,0,1,1,3,39
+persistent_for_loop_errors,adaptive_v2,40,10,4,0,24,16,21,15
+persistent_for_loop_errors,adaptive_v1_same_bank,40,1,0,0,39,39,37,0
+persistent_for_loop_errors,fixed,40,7,6,0,6,5,3,34

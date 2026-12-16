@@ -1,10 +1,10 @@
-# PyMentor AI — version 2
+# PyMentor AI V2.0
 
-Local academic prototype: an ontology-based adaptive intelligent tutoring system for Python control flow. The application reads the supplied OWL 2 RDF/XML file directly through RDFLib. It uses explicit Python rules for adaptation, not an LLM or a runtime description-logic reasoner. The original ontology schema and question identifiers are preserved; 34 curated code-tracing questions have been added.
+PyMentor AI V2.0 is an ontology-based adaptive intelligent tutoring system for introductory Python control flow, designed as a locally hosted academic prototype. The application reads the supplied OWL 2 RDF/XML file directly through RDFLib. It uses explicit Python rules for adaptation, not an LLM or a runtime description-logic reasoner. The original ontology schema and question identifiers are preserved; 34 curated code-tracing questions have been added.
 
-## Start here — assessor quick guide
+## Quick start and reproducibility
 
-Download or clone the repository, extract it if necessary, and open the project folder. Python 3.13 and internet access to install dependencies are required. The application runs locally; GitHub does not host the running FastAPI server.
+Download or clone the repository, extract it if necessary, and open the project folder. Python 3.12 or 3.13 and internet access for initial dependency installation are required. The application runs locally; GitHub does not host the running FastAPI server.
 
 | Task | Windows | Evidence |
 | --- | --- | --- |
@@ -13,11 +13,11 @@ Download or clone the repository, extract it if necessary, and open the project 
 | Reproduce evaluation | Double-click `RUN_EVALUATION.bat` | New output in `evaluation/reproduced/`; original results remain in `evaluation/results/` |
 | Inspect ontology | Open `PyMentorAI_Ontology.owl` in Protégé | Concepts, properties, individuals and DL queries |
 
-The batch launchers are convenience wrappers; they have not been executed on Windows in the packaging environment. If they do not run, use the manual instructions below. To evaluate on macOS/Linux, activate the environment and run `PYTHONPATH=. python evaluation/evaluate.py evaluation/reproduced`. Do not rerun `extend_ontology.py` on the final ontology. The evaluation reproduces results for simulated learners, not human learning outcomes.
+The batch launchers provide a convenient way to run the application, tests and evaluation. A Windows reproduction using Python 3.12.10 was reported on 14 December 2026: all 48 tests passed, with one deprecation warning, and the evaluation reproduced the reported counts and simulation outcomes. If they do not run, use the manual instructions below. To evaluate on macOS/Linux, activate the environment and run `PYTHONPATH=. python evaluation/evaluate.py evaluation/reproduced`. Do not rerun `extend_ontology.py` on the final ontology. The evaluation reproduces results for simulated learners, not human learning outcomes.
 
 ## Windows setup
 
-Install Python 3.13 (the tested version was 3.13.5). Open Command Prompt in the extracted PyMentorAI folder and run:
+Install Python 3.12 or 3.13. The original packaged regression used Python 3.13.5; the reported Windows reproduction used Python 3.12.10. Open Command Prompt in the extracted PyMentorAI folder and run:
 
 ```bat
 py -m venv .venv
@@ -60,9 +60,9 @@ python -m pytest -q
 
 The tests check ontology loading, answer mappings, adaptive states, prerequisites, diagnostic transition, persistence, profile isolation, page responses, CSRF tokens, invalid inputs and duplicate submission. They do not establish learning effectiveness, full accessibility compliance or production security. Tests use temporary databases, although importing the application creates the default local database if one is not already present.
 
-## Limitations and coursework evidence
+## Ontology validation and limitations
 
-FastAPI and RDFLib replace the previously proposed Streamlit and Owlready2 so that the application can be exercised with the available environment. No HermiT reasoning was executed by this application. Open the ontology in Protégé, inspect the model, run HermiT, and record genuine screenshots and results. The knowledge base contains original template-based and 34 additional curated code-tracing questions; all 17 concepts now have all three difficulty labels, which are design judgements rather than calibrated difficulty measures. New distractors are deliberately unmapped when they cannot support a specific misconception. The engine selects questions but does not generate new ones. The optional chatbot, achievements and public deployment are not implemented. The UI is intended for local use on loopback HTTP, not internet hosting. The application never executes learner-submitted code. No participant study has been conducted. Review and understand the code, confirm permitted AI assistance with the university and disclose it as required; do not describe generated development work as independently performed. Record your own installation, testing, evaluation and refinements.
+FastAPI and RDFLib replaced the initially proposed Streamlit and Owlready2 to support local application integration. The runtime uses asserted ontology relationships and rule-based adaptation, rather than formal OWL reasoning. The separate Protégé inspection is documented in the assignment report. The knowledge base contains original template-based and 34 additional curated code-tracing questions; all 17 concepts now have all three difficulty labels, which are design judgements rather than calibrated difficulty measures. New distractors are deliberately unmapped when they cannot support a specific misconception. The engine selects questions but does not generate new ones. The optional chatbot, achievements and public deployment are not implemented. The UI is intended for local use on loopback HTTP, not internet hosting. The application never executes learner-submitted code. No participant study has been conducted. AI assistance contributed to development and documentation; the assignment report provides a separate declaration of AI assistance and distinguishes reported practical work from assisted evidence.
 
 ## Version 2 evaluation
 
@@ -72,4 +72,6 @@ FastAPI and RDFLib replace the previously proposed Streamlit and Owlready2 so th
 - `evaluation/results/` contains raw traces, counts and performance measurements. `evaluation/pytest.txt` and `pytest.xml` record the regression run. The four simulated profiles each answer 4 diagnostic and 40 practice questions in each of three arms (528 total). No human participants or learning-gain measurements are involved.
 - The original policy and revised policy both respect prerequisites during practice. Rotation does not unlock dependent topics without mastery. The new policy may rotate to a mastered topic if no other unmastered eligible topic exists, and repetition remains possible.
 
-Review the code and ontology in Protégé, record your own implementation decisions and screenshots, and confirm academic AI-use rules before submission. Public deployment has not been implemented. The student subsequently reported matching counts for all ten Protégé DL queries; these practical results are separate from the bundled programmatic competency checks. The specific reasoner identity has not been independently confirmed in this package.
+## Protégé validation evidence
+
+All ten manually executed Protégé DL queries were reported to match their expected instance counts. The programming-concept count of 17 is supported by a screenshot in the assignment report; the other nine counts remain self-reported. Screenshots dated 15 December 2026 show HermiT 1.4.3.456 active and the inferred class hierarchy displayed. These observations are separate from the bundled programmatic competency checks and do not establish the correctness of every OWL axiom. The saved annotation revision has not been independently inspected. Public deployment has not been implemented.
